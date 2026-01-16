@@ -1,14 +1,18 @@
-/*
-문제: 완주하지 못한 선수 (프로그래머스 Lv1)
-풀이: HashMap으로 참가자 빈도 계산 후 완주자 차감
-시간복잡도: O(n)
-*/
+/**
+ * [프로그래머스 Lv1 - 완주하지 못한 선수]
+ *
+ * 문제 요약:
+ * - 참가자 명단과 완주자 명단이 주어진다.
+ * - 완주자 명단은 참가자 명단보다 항상 1명 적다.
+ * - 동명이인이 있을 수 있으며, 완주하지 못한 참가자 1명을 찾아야 한다.
+ *
+ * 풀이: HashMap으로 참가자 빈도 계산 후 완주자 차감
+ */
 
 import java.util.*;
 
 class Solution {
     public String solution(String[] participant, String[] completion) {
-        String answer = "";
         Map<String, Integer> map = new HashMap<>();
 
         // 참가자 카운트
@@ -28,6 +32,6 @@ class Solution {
             }
         }
 
-        return answer;
+        return "";
     }
 }
